@@ -15,4 +15,5 @@ First, we learned some basic React programming and SOLID concepts related to POD
 5. Andrea and Sara will work on part 8.
 6. Part 9 will be done by Marcos.
 7. Part 11 will be developed by Luis. 
+
 These assignments are subject to change, in case some member needs help to develop their parts. 
