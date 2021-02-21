@@ -11,3 +11,7 @@ Most of these can also be found following links from the [course webpage](https:
 ## Technical Documentation
 
 * Main page for the technical reports: <https://solidproject.org/TR/>.
+
+# MongoDB
+
+* Geospatial queries: <https://docs.mongodb.com/manual/geospatial-queries/>
