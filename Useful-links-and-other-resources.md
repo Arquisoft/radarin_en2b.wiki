@@ -5,6 +5,7 @@ Most of these can also be found following links from the [course webpage](https:
 # Documentation format
 
 * Main page: <https://docs.arc42.org/home/>.
+* AsciiDoc syntax reference: <https://docs.asciidoctor.org/asciidoc/latest/syntax-quick-reference/>
 
 # SOLID
 
