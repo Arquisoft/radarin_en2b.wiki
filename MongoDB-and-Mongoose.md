@@ -18,18 +18,23 @@ In order to run the mongo db database we only need docker as it is the manager o
 ## Connecting to MongoDB
 
 // import the mongoose module
+
 const mongoose = require("mongoose")
 
 // example of setting up a default mongoose connection
+
 mongoose.connect('mongodb://localhost:27017/myapp', {useNewUrlParser: true, useUnifiedTopology: true});
 
 // or (if we want and need to specify several more paramentes in the uri)
+
 mongoose.connect('mongodb://username:password@host:port/database?options...', {useNewUrlParser: true, useUnifiedTopology: true});
 
 // to handle initial connection errors
+
 mongoose.connect(...).catch(error => handleError(error));
 
 // to handle errors after initial connection was established, we should listen for error events on the connection.
+
 mongoose.connection.on('error', err => {
   logError(err);
 });
@@ -72,6 +77,7 @@ Mongoose schemas have a timestamps option that tells Mongoose to automatically m
 When you enable timestamps, Mongoose adds createdAt and updatedAt properties to your schema. By default, createdAt and updatedAt are of type Date. When you update a document, Mongoose automatically increments updatedAt.
 
 const GeoJSON = require('mongoose-geojson-schema')
+
 const mongoose = require("mongoose")
 
 const schema = mongoose.Schema(
@@ -93,6 +99,7 @@ const doc = await User.create({ webId: "https://in..../user/asdfg",
 				authKey: "auth123456789"});
 
 doc.createdAt; // 2020-07-06T20:36:59.414Z
+
 doc.updatedAt; // 2020-07-06T20:36:59.414Z
 
 doc.createdAt instanceof Date; // true
