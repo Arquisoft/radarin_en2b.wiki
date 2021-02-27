@@ -8,7 +8,7 @@
 
 ## What we have done / talked during the meeting
 
-Our teacher evaluated the documentation of the project. He told us that there were some small errors we needed to correct, but the rest of the documentation was ok.
+Our teacher evaluated the first version of our documentation of the project. He told us that there were some small errors we needed to correct, but the rest of the documentation was ok.
 
 We asked the teacher about some doubts we had of our project. Questions related with notifactions, admin options and the map.
 
