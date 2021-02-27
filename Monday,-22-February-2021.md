@@ -16,4 +16,11 @@ We also discussed what we needed to do for next Monday.
 
 ## Work assingment for next session
 
-We made
+For next Monday we will research information about different topics of the project:
+1. Andrea -> Mogodb Queries, Schemas and Indexes.
+2. Sara -> React Native, how to start using it.
+3. Marcos -> SOLID: get friends from pods, storage in pods, pod structure/database/schema.
+4. Héctor -> SOLID authentication, what to store if anything and login.
+5. Luis -> Prometheus and grafana dashboard
+
+js testing and admin options still pending to be assigned.
