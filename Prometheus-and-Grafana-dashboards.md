@@ -58,3 +58,11 @@ Examples of exporters include :
 	-Database exporters : for MongoDB databases, SQL servers, and MySQL servers.	WE WILL USE THIS FOR MONGO
 	-HTTP exporters : for HAProxy, Apache or NGINX servers.	WE WILL USE HAProxy for HTTP metrics
 	-Unix exporters : you can monitor system performance using built node exporters that exposes complete system metrics out of the box.
+
+# Grafana
+
+Grafana is an analysis platform for metrics, which allows you to alert, visualize and understand data no matter where it is stored. It is very flexible and easy to use. It provides you with many different charts and alerts for the web when connected to supported data sources like Prometheus.
+
+## How to connect Prometheus and Grafana dashboards
+
+There are different ways to connect Prometheus and Grafana, here are some of these links which are easy to understand:
