@@ -13,4 +13,5 @@
 [**Links & Other**](https://github.com/Arquisoft/radarin_en2b/wiki/Useful-links-and-other-resources)
 * [React-Native + Expo](https://github.com/Arquisoft/radarin_en2b/wiki/React-Native-and-Expo---Notifications)
 * [MongoDB and Mongoose](https://github.com/Arquisoft/radarin_en2b/wiki/MongoDB-and-Mongoose)
+* [Prometheus and Grafana dashboards](https://github.com/Arquisoft/radarin_en2b/wiki/Prometheus-and-Grafana-dashboards)
 
