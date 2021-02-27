@@ -9,7 +9,7 @@ First, we need to install mongoose if it is not already done. Mongoose is instal
 
 `npm install mongoose`
 
-To be able to use schema definitions for GeoJSON types we need first to have installed node.js, mongodb and mogoose. [documentation] (https://www.npmjs.com/package/mongoose-geojson-schema)
+To be able to use schema definitions for GeoJSON types we need first to have installed node.js, mongodb and mogoose. [documentation](https://www.npmjs.com/package/mongoose-geojson-schema)
 
 `npm install mongoose-geojson-schema --save`
 
@@ -34,13 +34,13 @@ mongoose.connection.on('error', err => {
   logError(err);
 });
 
-[connection documentation] (https://mongoosejs.com/docs/connections.html)
+[connection documentation](https://mongoosejs.com/docs/connections.html)
 
 ## Queries
 
-In the following link ([here] (https://mongoosejs.com/docs/api.html#Query)) there are lots of query methods and examples of how to do them.
+In the following link ([here](https://mongoosejs.com/docs/api.html#Query)) there are lots of query methods and examples of how to do them.
 
-We can also use helper functions that mongoose models provides us for CRUD operations. Each of these functions returns a mongoose query object. Link to the documentation [here] (https://mongoosejs.com/docs/queries.html)
+We can also use helper functions that mongoose models provides us for CRUD operations. Each of these functions returns a mongoose query object. Link to the documentation [here](https://mongoosejs.com/docs/queries.html)
 
 To make a query which specifies a GeoJSON data (in this case a point), $near operator requires a 2dsphere index and has the following syntax and considering a collection places:
 
@@ -63,7 +63,7 @@ If specifying latitude and longitude coordinates as in the example before, list 
 
 The query returns documents that are at least 1000 meters from and at most 5000 meters from the specified GeoJSON point, sorted from nearest to farthest.
 
-[$near documentation] (https://docs.mongodb.com/manual/reference/operator/query/near/)
+[$near documentation](https://docs.mongodb.com/manual/reference/operator/query/near/)
 
 ## Schema
 
@@ -97,7 +97,7 @@ doc.updatedAt; // 2020-07-06T20:36:59.414Z
 
 doc.createdAt instanceof Date; // true
 
-[timestamps link] (https://masteringjs.io/tutorials/mongoose/timestamps)
+[timestamps link](https://masteringjs.io/tutorials/mongoose/timestamps)
 
 Another option is to have the timestamps disabled (default behaviour) and do it manually as following:
 
@@ -124,16 +124,16 @@ module.exports = mongoose.model("User", schema)
 
 Indexes support the efficient execution of queries in MongoDB. Without indexes, MongoDB must perform a collection scan, i.e. scan every document in a collection, to select those documents that match the query statement.
 
-[indexes] (https://mongoosejs.com/docs/guide.html#indexes)
+[indexes](https://mongoosejs.com/docs/guide.html#indexes)
 
-[compound indexes] (https://docs.mongodb.com/manual/core/index-compound)
+[compound indexes](https://docs.mongodb.com/manual/core/index-compound)
 
-[examples of different indexes] (https://mongoosejs.com/docs/2.7.x/docs/indexes.html)
+[examples of different indexes](https://mongoosejs.com/docs/2.7.x/docs/indexes.html)
 
 ## More useful documentation
 
-[Express Tutorial] (https://developer.mozilla.org/es/docs/Learn/Server-side/Express_Nodejs/mongoose)
+[Express Tutorial](https://developer.mozilla.org/es/docs/Learn/Server-side/Express_Nodejs/mongoose)
 
-[mongoosejs] (https://mongoosejs.com)
+[mongoosejs](https://mongoosejs.com)
 
-To look for a complete guide about schemas, schema types, connections, models, documents, subdocuments, queries, etc click [here] (https://mongoosejs.com/docs/guide.html)
+To look for a complete guide about schemas, schema types, connections, models, documents, subdocuments, queries, etc click [here](https://mongoosejs.com/docs/guide.html)
