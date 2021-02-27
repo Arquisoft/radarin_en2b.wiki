@@ -18,9 +18,9 @@ We also discussed what we needed to do for next Monday.
 
 For next Monday we will research information about different topics of the project:
 1. Andrea -> Mogodb Queries, Schemas and Indexes.
-2. Sara -> React Native, how to start using it.
+2. Sara -> Notifications, React Native and how to start using it.
 3. Marcos -> SOLID: get friends from pods, storage in pods, pod structure/database/schema.
 4. Héctor -> SOLID authentication, what to store if anything and login.
-5. Luis -> Prometheus and grafana dashboard
+5. Luis -> Prometheus and grafana dashboards.
 
 js testing and admin options still pending to be assigned.
