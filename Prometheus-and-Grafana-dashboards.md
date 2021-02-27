@@ -9,7 +9,7 @@ First, you want to be able to extract metrics from your systems. You can do it i
 * By ‘instrumenting‘ your application, meaning that your application will expose Prometheus compatible metrics on a given URL. Prometheus will define it as a target and scrap it on a given period.
 
 * By using of the prebuilt exporters : Prometheus has an entire collection of exporters for existing technologies. You can for example find prebuilt exporters for Linux machine monitoring (node exporter), for very established databases (SQL exporter or MongoDB exporter) 
-	and even for HTTP load balancers (such as the HAProxy exporter). THIS IS THE ONE WE WILL USE
+	and even for HTTP load balancers (such as the HAProxy exporter).
 
 * By using the Pushgateway : sometimes you have applications or jobs that do not expose metrics directly. Those applications are either not designed for it (such as batch jobs for example), or you may have made the choice not to expose those metrics directly via your app.
 
@@ -55,9 +55,9 @@ In our case, this will be done with Node.js via a third party client library.
 For ‘well-known’ applications, servers or databases, Prometheus built with vendors exporters that you can use in order to monitor your targets.
 
 Examples of exporters include :
-	-Database exporters : for MongoDB databases, SQL servers, and MySQL servers.	WE WILL USE THIS FOR MONGO
-	-HTTP exporters : for HAProxy, Apache or NGINX servers.	WE WILL USE HAProxy for HTTP metrics
-	-Unix exporters : you can monitor system performance using built node exporters that exposes complete system metrics out of the box.
+* Database exporters : for MongoDB databases, SQL servers, and MySQL servers.
+* HTTP exporters : for HAProxy, Apache or NGINX servers.
+* Unix exporters : you can monitor system performance using built node exporters that exposes complete system metrics out of the box.
 
 # Grafana
 
