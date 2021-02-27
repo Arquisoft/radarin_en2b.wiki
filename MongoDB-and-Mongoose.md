@@ -136,4 +136,4 @@ Indexes support the efficient execution of queries in MongoDB. Without indexes, 
 
 [mongoosejs](https://mongoosejs.com)
 
-To look for a complete guide about schemas, schema types, connections, models, documents, subdocuments, queries, etc click [here](https://mongoosejs.com/docs/guide.html)
+To look for a complete guide about schemas, schema types, connections, models, documents, subdocuments, queries, etc click [here](https://mongoosejs.com/docs/guide.html).
