@@ -1,6 +1,6 @@
 Prometheus is an event-handler and monitoring software. It is based on time-series data, it is capable of creating events and alerting a console of centralized management. Software is installed in each of the nodes so it is reliable and independent. You can also make queries on these nodes. The usual thing is to present all the monitoring information on a solution called Grafana.
 
-After saying this, we will talk abput Prometheus and all its features.
+After saying this, we will talk about Prometheus and all its features.
 
 
 First, you want to be able to extract metrics from your systems. You can do it in very different ways :
