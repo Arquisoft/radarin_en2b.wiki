@@ -66,4 +66,5 @@ Grafana is an analysis platform for metrics, which allows you to alert, visualiz
 ## How to connect Prometheus and Grafana dashboards
 
 There are different ways to connect Prometheus and Grafana, here are some of these links which are easy to understand:
-[hello]https://www.scaleway.com/en/docs/configure-prometheus-monitoring-with-grafana/
+* [Configure a Prometheus Monitoring Server with a Grafana Dashboard](https://www.scaleway.com/en/docs/configure-prometheus-monitoring-with-grafana/)
+* [Complete MySQL dashboard with Grafana & Prometheus](https://medium.com/schkn/complete-mysql-dashboard-with-grafana-prometheus-36e98cba1390)
