@@ -10,7 +10,7 @@
 
 Our teacher evaluated the first version of our documentation of the project. He told us that there were some small errors we needed to correct, but the rest of the documentation was ok.
 
-We asked the teacher about some doubts we had of our project. Questions related with notifactions, admin options and the map.
+We asked the teacher about some doubts we had of our project. Questions related with notifications, admin options and the possible feature of the map.
 
 We also discussed what we needed to do for next Monday.
 
