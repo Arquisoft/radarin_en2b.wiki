@@ -36,7 +36,9 @@ mongoose.connect(...).catch(error => handleError(error));
 // to handle errors after initial connection was established, we should listen for error events on the connection.
 
 mongoose.connection.on('error', err => {
+
   logError(err);
+
 });
 
 [connection documentation](https://mongoosejs.com/docs/connections.html)
@@ -50,16 +52,27 @@ We can also use helper functions that mongoose models provides us for CRUD opera
 To make a query which specifies a GeoJSON data (in this case a point), $near operator requires a 2dsphere index and has the following syntax and considering a collection places:
 
 db.places.find(
+
    {
+
      location:
+
        { $near :
+
           {
+
             $geometry: { type: "Point",  coordinates: [ -73.9667, 40.78 ] },
+
             $minDistance: 1000,
+
             $maxDistance: 5000
+
           }
+
        }
+
    }
+
 )
 
 If specifying latitude and longitude coordinates as in the example before, list the longitude first and then latitude:
@@ -81,21 +94,33 @@ const GeoJSON = require('mongoose-geojson-schema')
 const mongoose = require("mongoose")
 
 const schema = mongoose.Schema(
+
   {
+
     webId: String,
+
 	location: mongoose.Schema.Types.Point,
+
 	authKey: String
+
   },
+
   { timestamps: true }
+
 );
 
 const User = mongoose.model("User", schema); // User is a collection
 
 const doc = await User.create({ webId: "https://in..../user/asdfg",
+
 				location: {
+
 					type: "Point",
+
 					coordinates: [43.53573, -5.66152 ]
+
 				}, 
+
 				authKey: "auth123456789"});
 
 doc.createdAt; // 2020-07-06T20:36:59.414Z
@@ -106,23 +131,35 @@ doc.createdAt instanceof Date; // true
 
 [timestamps link](https://masteringjs.io/tutorials/mongoose/timestamps)
 
-Another option is to have the timestamps disabled (default behaviour) and do it manually as following:
+Another option is to have the timestamps disabled (default behaviour) and do it manually as following but in my opinion the first is the best option:
 
 const schema = mongoose.Schema({
+
 	webId: String,
+
 	location: mongoose.Schema.Types.Point,
+
 	timestamp: Date,
+
     authKey: String
+
 })
 
 var user = {
 	webId: "https://in..../user/asdfg",
+
 	location: {
+
 		type: "Point",
+
 		coordinates: [43.53573, -5.66152 ]
+
 	}, 
+
 	timestamp: ISODate("2021-02-28T12:00:00.000Z"),
+
 	authKey: "auth123456789"
+
 }
 
 module.exports = mongoose.model("User", schema)
