@@ -9,9 +9,11 @@ First, we need to install mongoose if it is not already done. Mongoose is instal
 
 `npm install mongoose`
 
+
 To be able to use schema definitions for GeoJSON types we need first to have installed node.js, mongodb and mogoose. [documentation](https://www.npmjs.com/package/mongoose-geojson-schema)
 
 `npm install mongoose-geojson-schema --save`
+
 
 In order to run the mongo db database we only need docker as it is the manager of doing it.
 
@@ -21,17 +23,21 @@ In order to run the mongo db database we only need docker as it is the manager o
 
 const mongoose = require("mongoose")
 
+
 // example of setting up a default mongoose connection
 
 mongoose.connect('mongodb://localhost:27017/myapp', {useNewUrlParser: true, useUnifiedTopology: true});
+
 
 // or (if we want and need to specify several more paramentes in the uri)
 
 mongoose.connect('mongodb://username:password@host:port/database?options...', {useNewUrlParser: true, useUnifiedTopology: true});
 
+
 // to handle initial connection errors
 
 mongoose.connect(...).catch(error => handleError(error));
+
 
 // to handle errors after initial connection was established, we should listen for error events on the connection.
 
@@ -40,6 +46,7 @@ mongoose.connection.on('error', err => {
   logError(err);
 
 });
+
 
 [connection documentation](https://mongoosejs.com/docs/connections.html)
 
