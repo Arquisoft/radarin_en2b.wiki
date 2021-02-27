@@ -23,4 +23,4 @@ For next Monday we will research information about different topics of the proje
 4. Héctor -> SOLID authentication: what to store if anything and login.
 5. Luis -> Prometheus and Grafana Dashboards.
 
-js testing and admin options still pending to be assigned.
+Javascript testing and admin options still pending to be assigned.
