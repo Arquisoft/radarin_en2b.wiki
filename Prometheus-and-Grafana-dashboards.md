@@ -55,8 +55,8 @@ In our case, this will be done with Node.js via a third party client library.
 For ‘well-known’ applications, servers or databases, Prometheus built with vendors exporters that you can use in order to monitor your targets.
 
 Examples of exporters include :
-* Database exporters : for MongoDB databases, SQL servers, and MySQL servers.
-* HTTP exporters : for HAProxy, Apache or NGINX servers.
+* Database exporters : for *MongoDB databases*, SQL servers, and MySQL servers.
+* HTTP exporters : for *HAProxy*, Apache or NGINX servers.
 * Unix exporters : you can monitor system performance using built node exporters that exposes complete system metrics out of the box.
 
 # Grafana
