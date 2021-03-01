@@ -82,35 +82,23 @@ const GeoJSON = require('mongoose-geojson-schema')
 
 const mongoose = require("mongoose")
 
-const schema = mongoose.Schema(
-
-  {
-
-    webId: String,
-
-	location: mongoose.Schema.Types.Point,
-
-	authKey: String
-
-  },
-
-  { timestamps: true }
-
-);
+    const schema = mongoose.Schema(
+        {
+            webId: String,
+	    location: mongoose.Schema.Types.Point,
+	    authKey: String
+        },
+        { timestamps: true }
+    );
 
 const User = mongoose.model("User", schema); // User is a collection
 
-const doc = await User.create({ webId: "https://in..../user/asdfg",
-
-				location: {
-
-					type: "Point",
-
-					coordinates: [43.53573, -5.66152 ]
-
-				}, 
-
-				authKey: "auth123456789"});
+    const doc = await User.create({ webId: "https://in..../user/asdfg",
+        location: {
+        type: "Point",
+        coordinates: [43.53573, -5.66152 ]
+    }, 
+    authKey: "auth123456789"});
 
 doc.createdAt; // 2020-07-06T20:36:59.414Z
 
@@ -122,34 +110,22 @@ doc.createdAt instanceof Date; // true
 
 Another option is to have the timestamps disabled (default behaviour) and do it manually as following but in my opinion the first is the best option:
 
-const schema = mongoose.Schema({
+    const schema = mongoose.Schema({
+        webId: String,
+        location: mongoose.Schema.Types.Point,
+        timestamp: Date,
+        authKey: String
+    })
 
-	webId: String,
-
-	location: mongoose.Schema.Types.Point,
-
-	timestamp: Date,
-
-    authKey: String
-
-})
-
-var user = {
+    var user = {
 	webId: "https://in..../user/asdfg",
-
 	location: {
-
 		type: "Point",
-
 		coordinates: [43.53573, -5.66152 ]
-
 	}, 
-
 	timestamp: ISODate("2021-02-28T12:00:00.000Z"),
-
 	authKey: "auth123456789"
-
-}
+    }
 
 module.exports = mongoose.model("User", schema)
 
