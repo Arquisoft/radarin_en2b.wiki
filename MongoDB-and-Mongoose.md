@@ -122,9 +122,9 @@ Another option is to have the timestamps disabled (default behaviour) and do it 
         location: {
 		type: "Point",
 		coordinates: [43.53573, -5.66152 ]
-	}, 
-	timestamp: ISODate("2021-02-28T12:00:00.000Z"),
-	authKey: "auth123456789"
+        }, 
+        timestamp: ISODate("2021-02-28T12:00:00.000Z"),
+        authKey: "auth123456789"
     }
 
     module.exports = mongoose.model("User", schema)
