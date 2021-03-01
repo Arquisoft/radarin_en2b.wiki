@@ -13,6 +13,11 @@ Most of these can also be found following links from the [course webpage](https:
 
 * Main page for the technical reports: <https://solidproject.org/TR/>.
 
+## Libraries
+
+* Authentication for multiple users in node: [docs](https://docs.inrupt.com/developer-tools/javascript/client-libraries/tutorial/authenticate/#in-a-node-js-environment), [lib](https://github.com/inrupt/solid-client-authn-js)
+* Solid node client, mostly for a node server in single user enviroments: <https://github.com/solid/solid-node-client>
+
 # MongoDB
 
 * Geospatial queries: <https://docs.mongodb.com/manual/geospatial-queries/>
