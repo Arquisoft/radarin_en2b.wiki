@@ -78,9 +78,9 @@ Mongoose schemas have a timestamps option that tells Mongoose to automatically m
 
 When you enable timestamps, Mongoose adds createdAt and updatedAt properties to your schema. By default, createdAt and updatedAt are of type Date. When you update a document, Mongoose automatically increments updatedAt.
 
-const GeoJSON = require('mongoose-geojson-schema')
+    const GeoJSON = require('mongoose-geojson-schema')
 
-const mongoose = require("mongoose")
+    const mongoose = require("mongoose")
 
     const schema = mongoose.Schema(
         {
@@ -91,7 +91,7 @@ const mongoose = require("mongoose")
         { timestamps: true }
     );
 
-const User = mongoose.model("User", schema); // User is a collection
+    const User = mongoose.model("User", schema); // User is a collection
 
     const doc = await User.create({ webId: "https://in..../user/asdfg",
         location: {
@@ -100,11 +100,11 @@ const User = mongoose.model("User", schema); // User is a collection
         }, 
         authKey: "auth123456789"});
 
-doc.createdAt; // 2020-07-06T20:36:59.414Z
+    doc.createdAt; // 2020-07-06T20:36:59.414Z
 
-doc.updatedAt; // 2020-07-06T20:36:59.414Z
+    doc.updatedAt; // 2020-07-06T20:36:59.414Z
 
-doc.createdAt instanceof Date; // true
+    doc.createdAt instanceof Date; // true
 
 [timestamps link](https://masteringjs.io/tutorials/mongoose/timestamps)
 
