@@ -95,10 +95,10 @@ const User = mongoose.model("User", schema); // User is a collection
 
     const doc = await User.create({ webId: "https://in..../user/asdfg",
         location: {
-        type: "Point",
-        coordinates: [43.53573, -5.66152 ]
-    }, 
-    authKey: "auth123456789"});
+            type: "Point",
+            coordinates: [43.53573, -5.66152 ]
+        }, 
+        authKey: "auth123456789"});
 
 doc.createdAt; // 2020-07-06T20:36:59.414Z
 
