@@ -51,29 +51,18 @@ We can also use helper functions that mongoose models provides us for CRUD opera
 
 To make a query which specifies a GeoJSON data (in this case a point), $near operator requires a 2dsphere index and has the following syntax and considering a collection places:
 
-db.places.find(
-
-   {
-
-     location:
-
-       { $near :
-
-          {
-
-            $geometry: { type: "Point",  coordinates: [ -73.9667, 40.78 ] },
-
-            $minDistance: 1000,
-
-            $maxDistance: 5000
-
-          }
-
-       }
-
-   }
-
-)
+    db.places.find(
+        {
+            location:
+            { $near :
+                {
+                    $geometry: { type: "Point",  coordinates: [ -73.9667, 40.78 ] },
+                    $minDistance: 1000,
+                    $maxDistance: 5000
+                }
+            }
+        }
+    )
 
 If specifying latitude and longitude coordinates as in the example before, list the longitude first and then latitude:
 - Valid longitude values are between -180 and 180, both inclusive.
