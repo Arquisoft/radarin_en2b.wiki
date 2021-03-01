@@ -4,7 +4,7 @@
 
 * [Monday, 01-02-2021](https://github.com/Arquisoft/radarin_en2b/wiki)
 * [Monday, 08-02-2021](https://github.com/Arquisoft/radarin_en2b/wiki/Monday,-08-02-2021)
-* [Wednesday, 10-02-2021](https://github.com/Arquisoft/radarin_en2b/wiki/Wenesday,-10-02-2021)
+* [Wednesday, 10-02-2021](https://github.com/Arquisoft/radarin_en2b/wiki/Wednesday,-10-02-2021)
 * [Saturday, 13-02-2021](https://github.com/Arquisoft/radarin_en2b/wiki/Saturday,-13-02-2021)
 * [Monday, 15-02-2021](https://github.com/Arquisoft/radarin_en2b/wiki/Monday,-15-February-2021)
 * [Sunday, 21-02-2021](https://github.com/Arquisoft/radarin_en2b/wiki/Sunday,-21-02-2021)
