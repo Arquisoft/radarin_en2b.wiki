@@ -24,3 +24,7 @@ Most of these can also be found following links from the [course webpage](https:
 # MongoDB
 
 * Geospatial queries: <https://docs.mongodb.com/manual/geospatial-queries/>
+
+# PODS
+* Little example on retrieving friends: <https://github.com/solid/profile-viewer-tutorial/>
+* Library for accessing PODS: <https://linkeddata.github.io/rdflib.js/Documentation/webapp-intro.html>
