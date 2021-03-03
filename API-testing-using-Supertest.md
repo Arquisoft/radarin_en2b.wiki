@@ -40,7 +40,7 @@ In the console / terminal we can see its output. But how can we write a test scr
 
             		.expect('Content-Type', /json/)
 
-			.expect(200, done);
+				.expect(200, done);
 
     		});
 
