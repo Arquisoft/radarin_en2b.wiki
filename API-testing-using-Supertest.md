@@ -32,15 +32,15 @@ In the console / terminal we can see its output. But how can we write a test scr
 
     		it('respond with json containing a list of all user's friend', function (done) {
 
-       		request(app)
+       			request(app)
 
-            		.get('/friends')
+            			.get('/friends')
 
-            		.set('Accept', 'application/json')
+            			.set('Accept', 'application/json')
 
-            		.expect('Content-Type', /json/)
+            			.expect('Content-Type', /json/)
 
-           		.expect(200, done);
+           			.expect(200, done);
 
     		});
 
