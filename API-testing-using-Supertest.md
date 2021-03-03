@@ -18,7 +18,7 @@ We can find in out project a package.json file that contains a subpart that corr
 
 In the console / terminal we can see its output. But how can we write a test script is described in the next section.
 
-## Writting tests and examples.
+## Writting tests and examples
 
 	const request = require('supertest'); // reference to import the module
 
