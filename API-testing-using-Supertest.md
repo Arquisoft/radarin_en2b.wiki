@@ -34,13 +34,13 @@ In the console / terminal we can see its output. But how can we write a test scr
 
        			request(app)
 
-            			.get('/friends')
+            		.get('/friends')
 
-            			.set('Accept', 'application/json')
+            		.set('Accept', 'application/json')
 
-            			.expect('Content-Type', /json/)
+            		.expect('Content-Type', /json/)
 
-           			.expect(200, done);
+           		.expect(200, done);
 
     		});
 
@@ -72,7 +72,7 @@ If we use **.end()**, expected assertions that fail will not be throwned, they w
 
         	return done();
 
-      	});
+	});
 
 We can also use promises:
 
@@ -84,9 +84,9 @@ We can also use promises:
 
         	done();
 
-      	})
+      })
 
-      	.catch(err => done(err))
+      .catch(err => done(err))
 	  
 ## Bibliography
 
