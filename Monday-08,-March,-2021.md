@@ -11,4 +11,5 @@ Next Monday, the delivery of the first prototype will be delivered. Knowing that
 ## Work assingment for next session
 1. Héctor will work on the login page
 2. Luis and Marcos will work on the home page and the friend list
-3. Sara and Andrea will work on the nearby friends map 
+3. Sara will work on the map view of our application
+4. Andrea will search and work on communicating with the data base 
