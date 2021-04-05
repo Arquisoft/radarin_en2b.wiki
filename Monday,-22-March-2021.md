@@ -8,19 +8,15 @@
 
 ## What we have done / talked during the meeting
 
-Our teacher evaluated the first version of our documentation of the project. He told us that there were some small errors we needed to correct, but the rest of the documentation was ok.
-
-We asked the teacher about some doubts we had of our project. Questions related with notifications, admin options and the possible feature of the map.
+We were given a presentation about "TDD, Code coverage (Codecov), Continuous Integration (Github Actions) and Tools to static analyze the code (Codacy)". Later on, we discussed what we had done for this Monday, the problems we had and how to solve them.
 
 We also discussed what we needed to do for next Monday.
 
 ## Work assingment for next session
 
 For next Monday we will research information about different topics of the project:
-1. Andrea -> Mogodb Queries, Schemas and Indexes.
-2. Sara -> React Native: notifications, and how to start using it.
-3. Marcos -> SOLID: get friends from pods, storage in pods, pod structure/database/schema.
-4. Héctor -> SOLID authentication: what to store if anything and login.
-5. Luis -> Prometheus and Grafana Dashboards.
-
-Javascript testing and possible admin options pending to be assigned.
+1. Andrea -> Implement admin options in webapp, basic webapp.
+2. Sara -> Locate friends in the map passed by the pod.
+3. Marcos -> Add pod functionality.
+4. Héctor -> Functionalities regarding localization.
+5. Luis -> List friends of the current user passed by the pods into the list.
