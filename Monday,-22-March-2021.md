@@ -15,7 +15,7 @@ We also discussed what we needed to do for next Monday.
 ## Work assingment for next session
 
 For next Monday we will research information about different topics of the project:
-1. Andrea -> Implement admin options in webapp, basic webapp.
+1. Andrea -> Implement admin options in webapp, basic webapp api.
 2. Sara -> Locate friends in the map passed by the pod.
 3. Marcos -> Add pod functionality.
 4. Héctor -> Functionalities regarding localization.
