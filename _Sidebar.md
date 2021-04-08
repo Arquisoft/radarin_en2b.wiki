@@ -13,7 +13,7 @@
 * [Monday, 08-03-2021](https://github.com/Arquisoft/radarin_en2b/wiki/Monday-08,-March,-2021)
 * [Monday, 15-03-2021](https://github.com/Arquisoft/radarin_en2b/wiki/Monday,-15-March-2021)
 * [Monday, 22-03-2021](https://github.com/Arquisoft/radarin_en2b/wiki/Monday,-22-March-2021)
-* [Monday, 04-04-2021](https://github.com/Arquisoft/radarin_en2b/wiki/Monday,-05-04-2021)
+* [Monday, 05-04-2021](https://github.com/Arquisoft/radarin_en2b/wiki/Monday,-05-04-2021)
 
 [**Links & Other**](https://github.com/Arquisoft/radarin_en2b/wiki/Useful-links-and-other-resources)
 * [React-Native + Expo](https://github.com/Arquisoft/radarin_en2b/wiki/React-Native-and-Expo---Notifications)
